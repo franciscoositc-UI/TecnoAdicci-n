@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("background.jpg"); /* Ruta de la imagen */
+    background-repeat: no-repeat;           /* No repite la imagen */
+    background-size: cover;                 /* La imagen cubre toda la pantalla */
+    background-position: center;            /* Centra la imagen */
+    background-attachment: fixed;           /* La imagen se queda fija al hacer scroll */
+    color: rgb(0, 255, 255);                           /* Texto blanco para que se vea mejor */
+    font-family: Arial, sans-serif;
+}
+footer{
+    font-size: xx-large;
+    color: rgb(0, 255, 255)
+}
+a {
+    color: rgb(38, 255, 0);            /* Color normal del link */
+    text-decoration: none;  /* Quita el subrayado (opcional) */
+    font-weight: bold;      /* Hace el texto más grueso */
+    font-size: x-large;
+}
+h1{
+    font-size: xx-large;
+}
+
+.imagen-derecha {
+    float: right;/* Mantiene la imagen alineada a la derecha */
+    margin-left: 30px;/* Espacio entre la imagen y el texto */
+    margin-right: 40px;/* Espacio entre la imagen y el borde derecho */
+    margin-top: 10px;/* (opcional) separa un poco del título */
+    width: 400px;/* Tamaño de la imagen, ajustable */
+    border-radius: 10px;/* (opcionasl) esquinas suaves */
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;/* Centra todo el bloque en la pantalla */
+    padding: 20px;/* Añade aire alrededor del contenido */
+}
+@media (max-width: 768px) {
+.contenedor {
+    flex-direction: column;
+    align-items: center;
+}
+}
